@@ -49,3 +49,8 @@ memory/
 # Project-local runtime/state
 data/
 .ai-digest/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
