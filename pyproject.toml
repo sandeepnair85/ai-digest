@@ -1,0 +1,29 @@
+[project]
+name = "ai-digest"
+version = "0.1.0"
+description = "Top 10 AI articles from the past week, ranked by engagement"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sandeep Nair" }]
+dependencies = [
+    "requests>=2.31",
+    "rich>=13.0",
+    "feedparser>=6.0",
+    "ddgs>=8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+ai-digest = "ai_digest.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ai_digest*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
